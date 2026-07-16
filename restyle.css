@@ -1,0 +1,168 @@
+* { margin: 0; padding: 0; font-family: 'Poppins', sans-serif; box-sizing: border-box; }
+
+/* NAV - TETAP SESUAI ASLI */
+nav {
+    background-color: rgb(23, 30, 42);
+    width: 100%;
+}
+
+.nav-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+}
+
+.nav-top .logo {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.nav-top .logo img {
+    height: 50px;
+    margin-right: 15px;
+}
+
+.nav-top h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.nav-bottom {
+    background-color: rgb(40, 47, 84);
+    border-top: solid rgb(75, 73, 122) 2px;
+}
+
+.nav-bottom ul {
+    display: flex;
+    list-style: none;
+}
+
+.nav-bottom li {
+    border-right: solid rgb(75, 73, 122) 2px;
+    transition: 0.3s ease;
+}
+
+.nav-bottom a {
+    display: flex;
+    align-items: center;
+    padding: 15px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.nav-bottom a img {
+    height: 20px;
+    margin-right: 10px;
+    transition: 0.25s ease;
+}
+
+/* HOVER EFFECT ICON KUNING */
+.nav-bottom li:hover {
+    background-color: rgba(75, 75, 75, 0.4);
+}
+
+.nav-bottom li:hover img {
+    filter: brightness(0) saturate(100%) invert(77%) sepia(82%) saturate(748%) hue-rotate(359deg) brightness(102%) contrast(104%);
+}
+
+.nav-bottom li:hover a {
+    color: #ffcc00;
+}
+
+/* HAMBURGER */
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background: white;
+    transition: 0.3s;
+}
+
+/* LAYOUT & HEADER RATA KIRI */
+.container-result { display: flex; flex-direction: column; align-items: center; padding: 20px; width: 100%; }
+
+/* Div pembungkus biar semua teks di atas rata kiri sejajar */
+.header-wrapper { width: 100%; max-width: 900px; text-align: left; margin-bottom: 20px; }
+
+.breadcrumb { font-size: 14px; margin-bottom: 20px; }
+.breadcrumb a { text-decoration: none; color: #555; }
+
+.page-title { font-size: 32px; margin-bottom: 5px; text-align: left; }
+.subjudul { color: #666; margin-bottom: 10px; text-align: left; }
+.meta { color: #2e7d32; font-weight: 600; margin-bottom: 30px; text-align: left; }
+
+/* TIER LEGEND BOX */
+.tier-legend-box { width: 100%; max-width: 900px; background: white; border: 1px solid #aaa; border-radius: 8px; padding: 20px; margin-bottom: 20px; }
+.legend-items { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 10px; }
+.l-item { display: flex; align-items: center; gap: 8px; }
+
+.b { width: 25px; height: 25px; display: flex; align-items: center; justify-content: center; border-radius: 4px; font-weight: bold; font-size: 12px; color: black; }
+/* WARNA BADGE DIPERBAIKI */
+.s { background-color: #00b0f0 !important; }      /* Biru */
+.a { background-color: #92d050 !important; }      /* Hijau Muda */
+.b-tua { background-color: #00b050 !important; }  /* Hijau Tua */
+.c { background-color: #ffc000 !important; }      /* Kuning */
+.d { background-color: #ff0000 !important; }      /* Merah */
+
+.l-item p { font-size: 11px; margin: 0; }
+
+/* TIERLIST IMAGE */
+.tierlist-image-container { width: 100%; max-width: 900px; overflow-x: auto; }
+.tierlist-img { width: 100%; min-width: 600px; border: 3px solid #1e90ff; }
+
+/* OTHERS */
+.peringatan { background-color: #ff9595; padding: 20px; border: solid red 4px; border-radius: 8px; max-width: 900px; margin: 20px auto; width: 95%; }
+.quick-access { margin: 30px 0; display: flex; flex-direction: column; align-items: center; }
+.quick-buttons { display: flex; gap: 15px; flex-wrap: wrap; margin-top: 15px; }
+.tier-btn { padding: 10px 20px; border: 1px solid #aaa; border-radius: 8px; text-decoration: none; color: black; font-weight: 600; background: #f5f5f5; }
+
+/* CARDS */
+.tier-section { width: 95%; max-width: 900px; margin: auto; }
+.laptop-card { border: 1px solid #aaa; margin-bottom: 30px; background: white; width: 100%; }
+.rank-title { font-weight: bold; padding: 10px; background: #f5f5f5; border-bottom: 1px solid #aaa; }
+.laptop-body { display: flex; }
+.laptop-left { width: 40%; padding: 15px; border-right: 1px solid #aaa; display: flex; flex-direction: column; align-items: center; }
+.laptop-img-fix { width: 180px; height: auto; object-fit: contain; margin-bottom: 15px; }
+.laptop-right { width: 60%; padding: 15px; font-size: 13px; }
+.description { border-top: 1px solid #aaa; padding: 15px; font-size: 14px; }
+
+footer { background: #1a2744; padding: 40px; text-align: center; color: white; }
+
+/* RESPONSIVE (MOBILE) */
+@media screen and (max-width: 768px) {
+    .menu-toggle { display: block; }
+
+    /* Animasi Hamburger */
+    .menu-toggle.is-active .bar:nth-child(2) { opacity: 0; }
+    .menu-toggle.is-active .bar:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+    .menu-toggle.is-active .bar:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+    .nav-bottom {
+        display: none;
+        width: 100%;
+    }
+
+    .nav-bottom.active {
+        display: block;
+    }
+
+    .nav-bottom ul { flex-direction: column; }
+    .nav-bottom li { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .nav-bottom a { justify-content: center; }
+
+    /* Form Mobile */
+    .budget-card { padding: 30px 20px; }
+    .form-group { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .form-group label { width: 100%; }
+    .form-group input, .form-group select { max-width: 100%; width: 100%; }
+}

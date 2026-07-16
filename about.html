@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Budget2Build</title>
+  <link rel="stylesheet" href="aboutstyle.css">
+</head>
+<body>
+
+<!-- NAVIGASI -->
+    <nav>
+    <div class="nav-top">
+        <div class="logo">
+            <img src="/web-tierlist2/images/icon.png" alt="icon">
+            <h1>Budget2Build</h1>
+        </div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+
+    <div class="nav-bottom" id="nav-links">
+        <ul>
+            <li><a href="index.html"><img src="/web-tierlist2/images/Home.png" alt="home">Home</a></li>
+            <li><a href="caribudget.php"><img src="/web-tierlist2/images/Cpu.png" alt="search">Cari Budget</a></li>
+            <li><a href="build.php"><img src="/web-tierlist2/images/Monitor.png" alt="pc">Build PC</a></li>
+            <li><a href="about.html"><img src="/web-tierlist2/images/Info.png" alt="about">About</a></li>
+        </ul>
+    </div>
+</nav>
+
+<script>
+    const menu = document.querySelector('#mobile-menu');
+    const navLinks = document.querySelector('#nav-links');
+
+    menu.addEventListener('click', function() {
+        menu.classList.toggle('is-active');
+        navLinks.classList.toggle('active');
+    });
+</script>
+
+<!-- HERO -->
+<div class="hero">
+  <span class="hero-eyebrow">Tentang Budget2Build</span>
+  <h1>Dibuat dari sebuah <em>pertanyaan sederhana</em></h1>
+  <p>Platform rekomendasi laptop dan simulasi rakit PC yang lahir dari kebutuhan nyata pengguna sehari-hari.</p>
+</div>
+
+<!-- ORIGIN STORY -->
+<section class="origin">
+  <div class="section-inner">
+    <div class="origin-grid">
+      <div>
+        <div class="section-label">Latar Belakang</div>
+        <h2 class="section-title">Kenapa Budget2Build dibuat?</h2>
+        <div class="section-body">
+          <p>Semuanya bermula dari satu pertanyaan yang sering banget muncul di berbagai grup dan forum — <em>"bang, rekomendasi laptop dong buat budget segini?"</em></p>
+          <p>Pertanyaan itu sederhana, tapi jawabannya ternyata tidak. Banyak orang bingung memilih laptop bukan karena pilihan yang kurang, justru karena pilihan yang terlalu banyak tanpa panduan yang jelas.</p>
+          <p>Dari situlah ide Budget2Build lahir — sebuah platform yang bisa menjawab pertanyaan itu secara langsung, sistematis, dan berbasis data, bukan sekadar opini.</p>
+        </div>
+      </div>
+      <div class="quote-block">
+        <span class="quote-mark">"</span>
+        <blockquote>Bang, rekomendasi laptop dong untuk budget segini.</blockquote>
+        <p class="quote-caption">— Pertanyaan yang menginspirasi lahirnya Budget2Build</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FITUR UNGGULAN -->
+<section class="features">
+  <div class="section-inner">
+    <div class="section-label">Apa yang Bisa Dilakukan</div>
+    <h2 class="section-title">Dua fitur utama Budget2Build</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">💻</div>
+        <h3>Rekomendasi Laptop Tierlist</h3>
+        <p>Masukkan budget kamu, sistem langsung menampilkan rekomendasi laptop terbaik yang dikelompokkan dalam tierlist dari Tier S hingga Tier D berdasarkan value for money dan spesifikasi.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🖥️</div>
+        <h3>Simulasi Rakit PC</h3>
+        <p>Pilih komponen PC secara bebas — dari processor, GPU, RAM, hingga storage. Sistem otomatis menghitung total harga, build score performa, mendeteksi bottleneck, dan menguji kelayakan menjalankan berbagai software dan game populer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PEMBUAT -->
+<section class="maker">
+  <div class="section-inner">
+    <div class="section-label">Di Balik Layar</div>
+    <h2 class="section-title">Dibuat oleh</h2>
+    <div class="maker-card">
+      <div class="maker-avatar">B</div>
+      <div class="maker-info">
+        <h3>Bayu Alamsyah Pabarani</h3>
+        <div class="maker-meta">
+          <span class="maker-tag tag-role">Web Developer</span>
+          <span class="maker-tag tag-org">Inready Workgroup</span>
+        </div>
+        <p>Budget2Build adalah karya individu yang dibuat sebagai syarat penerimaan anggota di Inready Workgroup — sebuah organisasi yang terbagi dalam tiga konsentrasi: Web Developer, Mobile Developer, dan UI/UX Designer.</p>
+        <p style="margin-top:10px">Sebagai bagian dari konsentrasi Web Developer, proyek ini dirancang dan dibangun sepenuhnya secara mandiri dari awal — mulai dari ide, desain, pengembangan, hingga logika sistem yang berjalan di baliknya.</p>
+        <a href="https://www.instagram.com/bayualamsyh.__/" target="_blank" class="maker-contact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+          Instagram
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section class="techstack">
+  <div class="section-inner">
+    <div class="section-label">Teknologi</div>
+    <h2 class="section-title">Dibangun dengan</h2>
+    <p class="section-body">Stack teknologi yang digunakan dalam pengembangan Budget2Build dari sisi frontend hingga backend dan database.</p>
+    <div class="tech-grid">
+      <div class="tech-pill"><span class="tech-dot" style="background:#e34c26"></span>HTML</div>
+      <div class="tech-pill"><span class="tech-dot" style="background:#264de4"></span>CSS</div>
+      <div class="tech-pill"><span class="tech-dot" style="background:#f0db4f"></span>JavaScript</div>
+      <div class="tech-pill"><span class="tech-dot" style="background:#8892be"></span>PHP</div>
+      <div class="tech-pill"><span class="tech-dot" style="background:#00758f"></span>MySQL</div>
+      <div class="tech-pill"><span class="tech-dot" style="background:#f29111"></span>phpMyAdmin</div>
+      <div class="tech-pill"><span class="tech-dot" style="background:#3fb27f"></span>Laragon</div>
+    </div>
+  </div>
+</section>
+
+<!-- VISI KE DEPAN -->
+<section class="vision">
+  <div class="section-inner">
+    <div class="section-label">Pengembangan Selanjutnya</div>
+    <h2 class="section-title">Visi Budget2Build ke depan</h2>
+    <p class="section-body">Beberapa fitur yang direncanakan untuk dikembangkan di versi selanjutnya.</p>
+    <div class="vision-list">
+      <div class="vision-item">
+        <span class="vision-num">01</span>
+        <div>
+          <h4>Visualisasi Komponen Build PC</h4>
+          <p>Pengguna mendapatkan gambaran visual untuk setiap komponen yang dipilih beserta hasil rakitan akhirnya, sehingga pengalaman simulasi terasa lebih nyata dan mudah dipahami.</p>
+        </div>
+      </div>
+      <div class="vision-item">
+        <span class="vision-num">02</span>
+        <div>
+          <h4>Sistem Login & Berbagi Build</h4>
+          <p>Pengguna bisa menyimpan dan membagikan hasil rakitan PC mereka ke komunitas. Build milik orang lain bisa langsung dijadikan referensi atau ditiru sebagai titik awal perakitan.</p>
+        </div>
+      </div>
+      <div class="vision-item">
+        <span class="vision-num">03</span>
+        <div>
+          <h4>Review & Testimoni Tierlist</h4>
+          <p>Pengguna bisa membagikan pengalaman nyata mereka dengan laptop yang ada di tierlist. Testimoni komunitas membuat rekomendasi yang tersedia menjadi lebih terpercaya dan relevan.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">
+    <img src="/web-tierlist2/images/icon.png" alt="Logo" style="height:36px;">
+    <h1>Budget2Build</h1>
+  </div>
+  <p>Dibuat oleh Bayu Alamsyah Pabarani · Inready Workgroup</p>
+</footer>
+
+</body>
+</html>
